@@ -88,14 +88,14 @@ window.LINEMAN_DATA = {
       firstNames: [
         "Bubba",
         "Tank",
-        "Moose",
+        "Juggernaut",
         "Fridge",
         "Tiny",
         "Boomer",
         "Mongo",
         "Bruiser",
         "Big Cat",
-        "Grizzly",
+        "Bam-Bam",
         "Boulder",
         "Brickhouse",
         "Pudge",
@@ -135,6 +135,33 @@ window.LINEMAN_DATA = {
         "Pop-Tart",
         "Shortcake",
         "Kolache"
+      ]
+    },
+    "big-animals": {
+      label: "Big Powerful Animals",
+      firstNames: [
+        "Grizzly",
+        "Kodiak",
+        "Bison",
+        "Walrus",
+        "Moose",
+        "Muskox",
+        "Wolverine",
+        "Mammoth",
+        "Rhino",
+        "Gorilla",
+        "Silverback",
+        "Polar Bear",
+        "Bull Elk",
+        "Mastodon",
+        "Warthog",
+        "Hippo",
+        "Cape Buffalo",
+        "Orca",
+        "Narwhal",
+        "Bull Shark",
+        "Yeti",
+        "Sabretooth"
       ]
     }
   },
@@ -303,6 +330,39 @@ window.LINEMAN_DATA = {
         "Nuku'alofa, TO",
         "Hilo, HI",
         "Aiea, HI"
+      ]
+    },
+    "alaska-arctic": {
+      label: "Alaska & Arctic",
+      lastNames: [
+        "Ahvakana",
+        "Anagick",
+        "Ipalook",
+        "Kagak",
+        "Kiana",
+        "Kookesh",
+        "Kulukhon",
+        "Ningeok",
+        "Nukapigak",
+        "Okitkun",
+        "Okpeaha",
+        "Olrun",
+        "Paniak",
+        "Pungalik",
+        "Simeonoff",
+        "Tocktoo",
+        "Tukrook",
+        "Unger"
+      ],
+      hometowns: [
+        "Anchorage, AK",
+        "Fairbanks, AK",
+        "Utqiaġvik, AK",
+        "Nome, AK",
+        "Kodiak, AK",
+        "Bethel, AK",
+        "Juneau, AK",
+        "Kotzebue, AK"
       ]
     }
   },

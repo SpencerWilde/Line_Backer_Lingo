@@ -4,8 +4,8 @@ A simple, zero-build-step website for generating serious-yet-slightly-silly foot
 
 ## Features
 
-- **5 First-Name Themes:** Hearty Meals, Heavy Machinery & Industrial, Farm & Ranch, Classic Gridiron Nicknames, and Bakery & Comfort Sides (plus *All Themes*).
-- **5 Last-Name Regions:** South, Midwest, Texas & Southwest, Northeast & Rust Belt, and Pacific Islands (plus *All Regions*).
+- **6 First-Name Themes:** Hearty Meals, Heavy Machinery & Industrial, Farm & Ranch, Classic Gridiron Nicknames, Bakery & Comfort Sides, and Big Powerful Animals (plus *All Themes*).
+- **6 Last-Name Regions:** South, Midwest, Texas & Southwest, Northeast & Rust Belt, Pacific Islands, and Alaska & Arctic (plus *All Regions*).
 - **Full Lineman Scouting Card:** Jersey number (`#50`–`#79` / `#90`–`#99`), position, height & weight, region-matched hometown, 40-yard dash time, and a deadpan scouting note.
 - **Randomize Everything:** One click to scramble theme, region, and lineman.
 - **One-Click Copy & Recent Draft Picks:** Copy any generated name to your clipboard and revisit your last 10 picks.
