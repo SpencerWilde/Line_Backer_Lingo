@@ -1,4 +1,4 @@
-# Big Ugly Name Lab
+# Line Backer Name Generator
 
 A simple, zero-build-step website for generating serious-yet-slightly-silly football lineman names (like **Pot Roast Jones**). Pick a first-name theme and a last-name region to scout your next 330-pound trench legend.
 
